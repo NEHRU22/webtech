@@ -1,0 +1,238 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.top-header {
+  background: #0b3d91;
+  color: white;
+  padding: 15px 30px;
+}
+
+.logo-box h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.logo-box p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.home-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.main-title {
+  color: #0b3d91;
+}
+
+.main-desc {
+  max-width: 700px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+.role-cards {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.role-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #cccccc;
+  width: 200px;
+}
+
+.role-card button {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-card {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #cccccc;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+}
+
+.small-btn,
+.submit-btn,
+.menu-btn {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 12px;
+}
+
+.submit-row {
+  text-align: center;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.login-links {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.login-links a {
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+.dashboard-topbar {
+  background: #0b3d91;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  align-items: center;
+}
+
+.left-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.top-links {
+  display: flex;
+  gap: 20px;
+}
+
+.top-item {
+  position: relative;
+  cursor: pointer;
+}
+
+.top-dropdown {
+  display: none;
+  position: absolute;
+  top: 25px;
+  right: 0;
+  background: white;
+  color: black;
+  min-width: 150px;
+  box-shadow: 0 0 5px #999;
+  z-index: 1000;
+}
+
+.top-dropdown p {
+  margin: 0;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.top-dropdown p:hover {
+  background: #f2f2f2;
+}
+
+.dashboard-body {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  min-height: calc(100vh - 60px);
+  box-shadow: 2px 0 5px #ddd;
+  padding: 15px;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-list li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.sidebar-list li:hover {
+  background: #f0f0f0;
+}
+
+.hide-sidebar {
+  display: none;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.welcome-box,
+.data-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ddd;
+  margin-bottom: 20px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ddd;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  background: #f8f8f8;
+}
+
+.data-item {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background: #fafafa;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard-page">
+
+    <header class="dashboard-topbar">
+      <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+        <h2>VTOP Menu</h2>
+      </div>
+
+      <div class="top-links">
+        <div class="top-item" onclick="toggleTopDropdown('quickDD')">
+          Quick Links ▼
+          <div class="top-dropdown" id="quickDD">
+            <p onclick="loadData('attendance')">Attendance</p>
+            <p onclick="loadData('marks')">Marks</p>
+            <p onclick="loadData('timetable')">Timetable</p>
+            <p onclick="loadData('assignments')">Assignments</p>
+            <p onclick="loadData('fees')">Fees</p>
+            <p onclick="loadData('results')">Results</p>
+            <p onclick="loadData('profile')">Profile</p>
+          </div>
+        </div>
+
+        <div class="top-item" onclick="toggleTopDropdown('profileDD')">
+          Profile ▼
+          <div class="top-dropdown" id="profileDD">
+            <p onclick="loadData('profile')">My Profile</p>
+            <p onclick="logoutUser()">Logout</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-body">
+
+      <aside class="sidebar" id="sidebar">
+        <ul class="sidebar-list">
+          <li onclick="loadData('attendance')">Attendance</li>
+          <li onclick="loadData('marks')">Marks</li>
+          <li onclick="loadData('timetable')">Timetable</li>
+          <li onclick="loadData('assignments')">Assignments</li>
+          <li onclick="loadData('fees')">Fees</li>
+          <li onclick="loadData('results')">Results</li>
+          <li onclick="loadData('profile')">Profile</li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <div class="welcome-box">
+          <h1 id="welcomeTitle">Welcome Student</h1>
+          <p id="contentText">This is the dashboard page.</p>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-card" onclick="loadData('attendance')">
+            <h3>Attendance</h3>
+            <p>Check attendance details.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('marks')">
+            <h3>Marks</h3>
+            <p>Check marks details.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('timetable')">
+            <h3>Timetable</h3>
+            <p>Check timetable details.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('assignments')">
+            <h3>Assignments</h3>
+            <p>Check assignments.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('fees')">
+            <h3>Fees</h3>
+            <p>Check fee details.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('results')">
+            <h3>Results</h3>
+            <p>Check exam results.</p>
+          </div>
+
+          <div class="feature-card" onclick="loadData('profile')">
+            <h3>Profile</h3>
+            <p>Check profile information.</p>
+          </div>
+        </div>
+
+        <div class="data-box">
+          <h2 id="dataTitle">Dashboard Data</h2>
+          <div id="dataOutput">Click any feature to display data.</div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

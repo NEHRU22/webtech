@@ -1,0 +1,13 @@
+{
+  "name": "vtop-backend",
+  "version": "1.0.0",
+  "description": "Simple backend without express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init": "node initData.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.16.0"
+  }
+}
