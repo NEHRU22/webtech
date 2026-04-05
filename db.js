@@ -1,8 +1,7 @@
 const { MongoClient } = require("mongodb");
 
-const mongoUrl = process.env.MONGO_URL;
+const mongoUrl = process.env.MONGO_URL; // from Render
 const client = new MongoClient(mongoUrl);
-const dbName = "vtopdb";
 
 let dbObject = null;
 
@@ -12,7 +11,10 @@ async function connectDB() {
   }
 
   await client.connect();
-  dbObject = client.db(dbName);
+  dbObject = client.db("vtopdb");
+
+  console.log("MongoDB Connected");
+
   return dbObject;
 }
 
